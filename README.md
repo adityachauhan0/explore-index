@@ -114,7 +114,7 @@ no signatures, no line numbers, nothing a repo map already computes.
 
 ## Benchmarks
 
-**Setup.** 31 live `explore` subagent runs against [GrowiaCRM](https://github.com/adityachauhan0/GrowiaCRM)
+**Setup.** 31 live `explore` subagent runs against [GrowiaCRM](https://growiacrm.com)
 at commit `146b7f19` (1,406 code files, 6,336 symbols), on `opencode-go/space-bunny-free`.
 Tokens are **provider-billed** token counts read from the agent runtime's own usage store —
 not estimates. Accuracy is graded **mechanically** (required paths/symbols present in the
@@ -299,3 +299,7 @@ map compressed 3.56M tokens of source to 904 tokens (~3,935×).
 ## License
 
 MIT © [Aditya Chauhan](https://github.com/adityachauhan0)
+
+---
+
+<sub>Built by [Aditya Chauhan](https://github.com/adityachauhan0) · [@dragonofllms](https://x.com/dragonofllms) · [research.adityac.tech](https://research.adityac.tech)</sub>
